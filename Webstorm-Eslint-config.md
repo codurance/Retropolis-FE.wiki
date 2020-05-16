@@ -1,4 +1,4 @@
-# The project uses [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript).
+# The project uses [Airbnb JS Style Guide](https://github.com/airbnb/javascript).
 
 ## Configure in Webstorm
 
