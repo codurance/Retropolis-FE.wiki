@@ -1,4 +1,7 @@
-### A guide to configure Webstorm to use the project's eslint configuration
+# The project uses [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript).
+
+## Configure in Webstorm
+
 
 1. Go to `Settings` -> `ESLint` and then click `Manual ESLint Configuration`
 
@@ -7,4 +10,4 @@
 1. Then click the `Configuration File` and choose the only element in the dropdown. (it should be something like .../retropolis-fe/.eslintrc.js)
 
 
-> **Pro Tip!:** You can change the `Reformat code` shortcut and bind the same shortcut to the `Fix ESLint Problems` so it automatically fixes on the reformat code.
+> **Pro Tip!:** You can change the `Reformat code` shortcut key and bind the same shortcut key to the `Fix ESLint Problems` so it automatically fixes on the reformat code.
